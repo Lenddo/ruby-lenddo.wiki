@@ -10,7 +10,7 @@ Version 2.x will return a `Response` object with the following new methods:
 ## New Features
 Allow the end user to check the HTTP code and status.
 
-```
+```ruby
 require 'lenddo/white_label_client'
  
 application_id = "GENERATED_UNIQUE_ID"
